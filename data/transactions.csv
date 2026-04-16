@@ -1,0 +1,501 @@
+Date,Type,Category,Amount,Payment_Method
+2025-11-15,Income,Investments,891.46,Cash
+2025-12-31,Expense,Housing,578.19,UPI
+2025-10-31,Income,Freelance,1372.24,Debit Card
+2025-11-25,Expense,Utilities,111.61,Cash
+2026-04-04,Expense,Transportation,19.39,UPI
+2026-03-13,Expense,Housing,1293.85,UPI
+2026-01-15,Expense,Housing,1492.39,Credit Card
+2026-01-15,Expense,Transportation,186.14,Debit Card
+2026-02-10,Expense,Utilities,95.47,Cash
+2025-12-10,Income,Investments,236.66,Bank Transfer
+2026-01-13,Expense,Housing,624.24,Credit Card
+2025-11-25,Income,Salary,3920.42,Credit Card
+2026-04-03,Expense,Entertainment,67.12,Cash
+2025-11-01,Expense,Food,38.81,Debit Card
+2025-11-19,Expense,Housing,1288.69,Cash
+2026-02-12,Income,Business,1236.47,UPI
+2026-02-19,Income,Freelance,1244.75,UPI
+2026-04-02,Income,Salary,4701.92,Credit Card
+2026-02-05,Expense,Food,34.75,Bank Transfer
+2026-01-19,Expense,Housing,1352.51,Credit Card
+2026-01-16,Income,Freelance,1195.96,Bank Transfer
+2025-12-15,Expense,Healthcare,307.36,UPI
+2025-12-10,Expense,Housing,1095.38,Debit Card
+2026-01-01,Income,Investments,574.59,UPI
+2025-11-03,Expense,Food,83.25,Bank Transfer
+2025-10-23,Expense,Transportation,121.08,UPI
+2025-12-20,Expense,Healthcare,225.77,UPI
+2025-11-19,Expense,Entertainment,70.3,Bank Transfer
+2026-01-18,Expense,Transportation,130.98,Cash
+2025-11-11,Expense,Food,87.8,Credit Card
+2025-11-20,Expense,Housing,1140.72,Debit Card
+2026-03-06,Expense,Transportation,63.85,Cash
+2026-02-07,Expense,Housing,1230.07,Cash
+2025-10-20,Income,Freelance,501.97,Debit Card
+2026-02-13,Income,Salary,3251.12,Cash
+2025-12-20,Expense,Transportation,193.89,Cash
+2025-11-23,Expense,Entertainment,238.45,Credit Card
+2025-12-22,Expense,Utilities,59.8,Bank Transfer
+2026-01-18,Expense,Food,82.18,Cash
+2026-01-23,Expense,Entertainment,208.49,Debit Card
+2026-01-28,Income,Freelance,914.2,Cash
+2026-01-26,Expense,Food,35.51,Cash
+2025-12-02,Expense,Food,76.73,Bank Transfer
+2025-10-30,Expense,Housing,1111.17,Credit Card
+2025-12-17,Expense,Transportation,152.04,Cash
+2026-03-26,Income,Business,2452.72,Bank Transfer
+2026-03-08,Expense,Utilities,268.12,UPI
+2026-03-24,Income,Salary,4158.52,UPI
+2025-12-27,Expense,Housing,975.39,Cash
+2026-01-02,Expense,Healthcare,331.03,Bank Transfer
+2026-02-03,Income,Freelance,356.53,Debit Card
+2026-01-02,Income,Salary,4366.98,Bank Transfer
+2026-03-22,Expense,Food,39.46,Credit Card
+2026-03-17,Expense,Healthcare,286.41,Debit Card
+2026-02-19,Income,Salary,2315.86,UPI
+2026-03-03,Income,Investments,578.82,Debit Card
+2025-11-17,Expense,Food,49.85,Bank Transfer
+2026-01-19,Expense,Healthcare,101.19,Credit Card
+2026-02-10,Income,Salary,4861.93,UPI
+2026-01-05,Expense,Entertainment,79.82,Credit Card
+2026-03-19,Expense,Utilities,142.12,Bank Transfer
+2026-01-22,Expense,Food,82.95,Debit Card
+2026-04-16,Income,Freelance,688.37,Bank Transfer
+2025-12-07,Income,Investments,1456.49,Cash
+2026-02-03,Expense,Food,76.98,UPI
+2026-03-28,Expense,Utilities,143.28,Cash
+2025-12-19,Expense,Transportation,117.82,Bank Transfer
+2026-02-05,Expense,Food,43.67,Credit Card
+2025-11-29,Expense,Healthcare,387.02,UPI
+2026-01-10,Income,Business,1643.08,UPI
+2025-12-16,Expense,Entertainment,236.32,Debit Card
+2026-02-19,Income,Investments,1539.41,Debit Card
+2026-02-06,Expense,Food,55.57,UPI
+2026-04-11,Expense,Food,52.13,Bank Transfer
+2026-02-19,Income,Freelance,1281.07,UPI
+2026-02-09,Expense,Entertainment,155.39,Credit Card
+2026-01-08,Expense,Food,72.4,Cash
+2026-02-06,Income,Business,1301.47,Cash
+2026-01-09,Expense,Food,89.93,Debit Card
+2026-01-30,Income,Investments,817.34,UPI
+2026-01-11,Expense,Food,40.81,Debit Card
+2025-10-26,Income,Salary,2046.25,Debit Card
+2026-03-08,Income,Investments,824.57,UPI
+2025-11-12,Income,Salary,2010.85,Credit Card
+2025-10-23,Expense,Food,36.81,Debit Card
+2026-02-05,Expense,Housing,760.12,Bank Transfer
+2026-01-27,Expense,Utilities,100.26,Bank Transfer
+2025-11-23,Expense,Transportation,25.35,Cash
+2025-12-13,Expense,Entertainment,29.52,Credit Card
+2025-12-27,Expense,Housing,992.96,Credit Card
+2025-12-13,Expense,Food,98.19,Cash
+2026-04-13,Expense,Utilities,248.79,Bank Transfer
+2025-12-18,Expense,Utilities,251.08,UPI
+2025-11-23,Expense,Utilities,106.22,Credit Card
+2026-04-17,Expense,Housing,514.3,Debit Card
+2025-12-23,Expense,Utilities,276.96,Cash
+2026-03-05,Expense,Housing,1024.12,Debit Card
+2025-12-08,Expense,Housing,785.27,Debit Card
+2025-10-28,Expense,Entertainment,158.17,Credit Card
+2025-11-15,Expense,Food,89.26,Cash
+2026-04-04,Expense,Food,17.14,Debit Card
+2026-02-06,Expense,Food,51.81,Bank Transfer
+2026-04-15,Income,Investments,1866.75,Debit Card
+2025-11-18,Expense,Food,53.62,Bank Transfer
+2026-01-19,Expense,Food,78.36,Debit Card
+2026-02-22,Expense,Transportation,133.83,UPI
+2025-11-04,Expense,Entertainment,28.35,Bank Transfer
+2025-12-01,Expense,Food,28.5,UPI
+2025-10-25,Expense,Healthcare,397.15,Bank Transfer
+2026-02-06,Income,Business,1487.67,Credit Card
+2026-02-19,Expense,Entertainment,164.29,Debit Card
+2025-12-04,Expense,Food,19.53,Credit Card
+2025-11-11,Expense,Food,77.51,Debit Card
+2026-03-09,Expense,Utilities,271.9,Debit Card
+2026-03-28,Income,Salary,3730.83,Bank Transfer
+2026-02-13,Income,Investments,1206.23,Cash
+2026-04-10,Expense,Healthcare,156.78,Bank Transfer
+2025-10-21,Expense,Entertainment,193.88,Debit Card
+2026-03-13,Income,Investments,1402.37,Debit Card
+2025-11-02,Expense,Transportation,75.03,Credit Card
+2025-11-21,Expense,Housing,868.15,Credit Card
+2026-02-09,Income,Freelance,640.17,UPI
+2025-12-30,Expense,Food,85.47,Credit Card
+2026-02-22,Expense,Transportation,97.72,Cash
+2025-12-22,Expense,Transportation,141.4,Cash
+2026-04-10,Expense,Food,35.51,Cash
+2025-12-02,Income,Freelance,246.16,Debit Card
+2026-02-23,Expense,Housing,1439.5,UPI
+2025-11-19,Expense,Food,90.46,UPI
+2026-02-14,Expense,Utilities,248.5,Cash
+2026-03-05,Expense,Utilities,122.06,Cash
+2026-02-14,Expense,Healthcare,240.87,Credit Card
+2026-02-28,Expense,Healthcare,51.85,Debit Card
+2026-04-17,Expense,Food,97.83,Bank Transfer
+2026-01-03,Expense,Transportation,194.15,Cash
+2025-12-15,Expense,Transportation,148.35,Cash
+2026-03-13,Income,Freelance,870.45,Bank Transfer
+2025-11-10,Expense,Healthcare,69.33,Credit Card
+2025-12-05,Expense,Food,77.52,Credit Card
+2026-02-08,Expense,Food,64.18,Bank Transfer
+2026-03-17,Expense,Food,99.52,Cash
+2026-04-15,Expense,Utilities,98.29,Debit Card
+2026-01-17,Expense,Food,38.44,Bank Transfer
+2026-01-28,Expense,Utilities,182.83,Credit Card
+2025-12-02,Expense,Transportation,88.13,Bank Transfer
+2025-12-21,Expense,Entertainment,215.08,UPI
+2025-11-25,Income,Business,2168.56,Cash
+2025-11-24,Income,Business,1139.6,UPI
+2026-01-17,Expense,Food,27.09,UPI
+2026-02-06,Expense,Utilities,128.8,UPI
+2026-02-15,Expense,Entertainment,198.31,Credit Card
+2026-03-02,Income,Investments,437.14,Credit Card
+2026-01-21,Expense,Healthcare,340.42,UPI
+2026-02-13,Expense,Entertainment,122.66,Bank Transfer
+2026-03-05,Expense,Healthcare,247.96,Debit Card
+2026-04-07,Expense,Food,97.66,Cash
+2025-11-05,Income,Salary,2625.67,Debit Card
+2026-01-12,Income,Freelance,1110.71,Bank Transfer
+2026-01-03,Expense,Housing,864.12,Debit Card
+2026-03-31,Expense,Entertainment,65.64,UPI
+2026-02-07,Income,Investments,1282.93,UPI
+2026-03-13,Income,Business,1552.72,Cash
+2025-10-31,Expense,Healthcare,76.07,UPI
+2026-02-21,Expense,Housing,822.93,Cash
+2025-11-23,Expense,Food,54.2,Debit Card
+2026-02-07,Income,Freelance,268.5,UPI
+2026-01-18,Expense,Food,37.43,Cash
+2026-04-06,Expense,Housing,1326.91,UPI
+2026-02-12,Expense,Entertainment,245.03,Debit Card
+2026-03-08,Expense,Housing,834.21,UPI
+2025-10-25,Expense,Entertainment,217.9,Credit Card
+2025-11-14,Income,Freelance,1390.5,Credit Card
+2026-02-07,Expense,Utilities,240.86,Cash
+2026-02-20,Expense,Entertainment,149.48,Debit Card
+2025-12-06,Expense,Entertainment,131.76,Bank Transfer
+2026-01-13,Income,Freelance,507.45,Debit Card
+2025-10-24,Expense,Food,16.78,UPI
+2025-11-10,Expense,Transportation,109.1,UPI
+2026-03-20,Expense,Transportation,172.37,Bank Transfer
+2025-11-26,Expense,Utilities,180.13,Credit Card
+2025-12-08,Income,Freelance,1436.51,Cash
+2025-11-30,Expense,Food,16.1,Debit Card
+2025-12-26,Expense,Utilities,268.59,Cash
+2025-12-12,Income,Business,621.52,Debit Card
+2025-12-15,Expense,Utilities,118.87,Debit Card
+2025-12-06,Expense,Transportation,172.31,Cash
+2025-11-05,Income,Business,2864.03,Cash
+2025-12-21,Expense,Food,99.77,Bank Transfer
+2025-11-28,Expense,Food,70.01,Debit Card
+2025-12-08,Expense,Transportation,116.35,Bank Transfer
+2026-03-20,Expense,Food,49.72,UPI
+2026-01-03,Expense,Entertainment,200.33,UPI
+2025-12-30,Income,Salary,3900.25,Debit Card
+2025-12-20,Expense,Transportation,197.94,Debit Card
+2026-03-16,Expense,Transportation,20.52,Bank Transfer
+2026-01-04,Income,Investments,913.84,Credit Card
+2025-12-12,Expense,Entertainment,249.69,Debit Card
+2026-01-20,Expense,Utilities,296.31,Credit Card
+2026-04-15,Expense,Housing,876.5,Cash
+2025-12-13,Expense,Food,28.3,Bank Transfer
+2026-03-15,Expense,Transportation,175.63,Bank Transfer
+2025-11-14,Expense,Utilities,133.86,UPI
+2026-03-11,Expense,Food,57.19,Debit Card
+2026-01-02,Income,Investments,557.02,UPI
+2025-12-29,Expense,Utilities,168.71,Cash
+2026-01-30,Expense,Housing,925.47,Bank Transfer
+2026-01-31,Expense,Entertainment,245.42,Debit Card
+2026-03-04,Expense,Transportation,189.58,UPI
+2025-10-29,Expense,Utilities,132.5,UPI
+2026-03-25,Expense,Utilities,170.46,Credit Card
+2025-12-22,Expense,Healthcare,303.73,UPI
+2025-10-27,Expense,Food,21.05,Debit Card
+2026-01-15,Expense,Utilities,127.5,Cash
+2026-03-19,Expense,Housing,505.22,Cash
+2025-11-26,Expense,Healthcare,94.77,UPI
+2025-11-25,Expense,Entertainment,34.25,Cash
+2025-11-10,Expense,Food,89.62,Debit Card
+2026-01-21,Expense,Food,39.76,Bank Transfer
+2026-03-19,Income,Business,1418.06,Cash
+2025-11-16,Expense,Transportation,106.29,UPI
+2025-11-16,Expense,Food,60.73,UPI
+2026-04-15,Expense,Housing,1483.11,Credit Card
+2025-12-08,Expense,Food,13.69,Debit Card
+2026-01-01,Expense,Housing,1071.67,Cash
+2026-02-23,Expense,Entertainment,201.48,UPI
+2026-04-04,Expense,Entertainment,56.38,Credit Card
+2026-02-01,Expense,Housing,1183.64,UPI
+2026-02-14,Expense,Transportation,115.82,Cash
+2026-01-30,Expense,Housing,872.22,Bank Transfer
+2025-12-16,Income,Investments,1606.07,Bank Transfer
+2026-01-24,Expense,Entertainment,189.13,Bank Transfer
+2025-11-13,Expense,Transportation,47.62,Bank Transfer
+2025-12-18,Income,Business,1804.48,Bank Transfer
+2026-03-09,Income,Business,1937.91,Credit Card
+2025-12-06,Income,Salary,2601.1,Credit Card
+2026-03-29,Expense,Food,17.78,Debit Card
+2025-12-13,Income,Investments,1367.23,Bank Transfer
+2026-02-06,Expense,Utilities,218.23,Debit Card
+2026-04-01,Expense,Food,12.17,Debit Card
+2025-10-30,Expense,Food,85.48,Bank Transfer
+2026-03-29,Expense,Transportation,116.69,Cash
+2025-11-19,Expense,Transportation,16.53,Debit Card
+2026-02-25,Expense,Housing,1465.68,Cash
+2026-04-10,Expense,Food,53.82,Cash
+2026-03-02,Expense,Housing,709.33,Bank Transfer
+2026-01-06,Expense,Food,59.84,Bank Transfer
+2026-04-04,Income,Business,1221.66,Debit Card
+2025-12-03,Expense,Utilities,172.95,Cash
+2026-02-11,Expense,Housing,1367.54,UPI
+2025-12-29,Expense,Utilities,256.88,Debit Card
+2025-11-05,Expense,Utilities,247.6,Bank Transfer
+2026-02-15,Income,Investments,1255.44,Bank Transfer
+2025-11-04,Income,Business,1394.55,Bank Transfer
+2026-01-25,Income,Salary,2897.33,Cash
+2025-11-29,Income,Business,1275.21,UPI
+2025-11-18,Income,Investments,1699.35,Cash
+2026-01-08,Income,Investments,716.76,Credit Card
+2026-01-11,Expense,Housing,923.19,Bank Transfer
+2026-02-10,Income,Freelance,541.96,Bank Transfer
+2026-02-08,Expense,Utilities,146.16,Cash
+2026-04-01,Expense,Food,73.24,UPI
+2025-11-25,Income,Salary,2111.11,Credit Card
+2026-01-02,Expense,Food,100.0,Cash
+2026-03-01,Expense,Housing,993.24,Cash
+2026-02-12,Expense,Food,21.6,Bank Transfer
+2025-10-28,Expense,Transportation,157.61,UPI
+2026-02-16,Income,Salary,2728.12,Debit Card
+2026-01-10,Expense,Food,18.19,Debit Card
+2026-04-10,Expense,Healthcare,244.53,UPI
+2026-04-07,Expense,Utilities,159.88,Debit Card
+2025-11-24,Expense,Housing,1021.78,Bank Transfer
+2026-02-10,Expense,Utilities,86.33,Credit Card
+2026-01-11,Expense,Food,14.07,Credit Card
+2026-01-04,Income,Freelance,224.54,Credit Card
+2026-01-11,Expense,Utilities,147.73,Bank Transfer
+2026-02-25,Expense,Utilities,297.74,UPI
+2026-02-18,Expense,Food,22.71,Cash
+2026-02-01,Expense,Transportation,161.83,Credit Card
+2025-10-27,Income,Investments,1516.23,Credit Card
+2026-03-22,Expense,Utilities,227.53,UPI
+2026-03-12,Expense,Food,74.65,Cash
+2026-02-09,Expense,Food,47.46,Bank Transfer
+2026-02-20,Expense,Housing,689.72,Debit Card
+2025-12-27,Expense,Housing,930.99,UPI
+2026-01-25,Expense,Entertainment,151.5,Debit Card
+2025-11-21,Expense,Food,81.95,Bank Transfer
+2026-01-06,Expense,Food,10.47,Cash
+2026-03-04,Expense,Food,31.09,Cash
+2026-01-26,Expense,Housing,1080.25,Cash
+2025-11-11,Expense,Food,67.76,UPI
+2026-04-05,Expense,Housing,894.92,Debit Card
+2026-04-03,Expense,Housing,1062.41,Credit Card
+2026-03-07,Expense,Housing,1327.06,Bank Transfer
+2025-10-27,Expense,Food,53.14,Cash
+2025-11-04,Expense,Utilities,148.46,Debit Card
+2026-02-10,Expense,Food,18.19,Bank Transfer
+2026-02-22,Expense,Healthcare,191.15,Debit Card
+2026-03-03,Expense,Food,37.6,Debit Card
+2026-01-04,Expense,Food,12.53,Bank Transfer
+2025-12-07,Expense,Food,44.18,Cash
+2025-12-26,Expense,Utilities,98.67,Cash
+2026-03-01,Income,Business,2391.11,Credit Card
+2025-12-07,Income,Investments,668.06,Credit Card
+2025-11-06,Income,Business,1472.06,Cash
+2026-01-08,Expense,Food,83.89,Debit Card
+2026-01-24,Income,Salary,2408.76,Debit Card
+2025-12-02,Expense,Healthcare,354.63,Cash
+2026-01-31,Expense,Food,25.71,UPI
+2026-02-15,Income,Freelance,1400.91,Bank Transfer
+2026-01-04,Income,Business,977.67,Cash
+2026-01-20,Income,Business,779.12,Bank Transfer
+2026-04-11,Expense,Utilities,58.58,Credit Card
+2025-11-22,Income,Business,720.15,Credit Card
+2025-10-23,Expense,Housing,546.51,Debit Card
+2025-12-13,Expense,Food,93.2,Credit Card
+2025-10-23,Expense,Food,34.12,Debit Card
+2025-11-01,Income,Salary,4152.09,Credit Card
+2025-12-28,Income,Freelance,1458.8,Credit Card
+2026-03-25,Income,Business,2628.52,Bank Transfer
+2026-03-21,Expense,Utilities,180.47,Bank Transfer
+2026-04-09,Expense,Food,90.96,Debit Card
+2025-12-20,Income,Salary,2133.8,Credit Card
+2026-01-07,Expense,Housing,1164.32,Cash
+2025-11-21,Expense,Transportation,38.5,Debit Card
+2026-01-06,Expense,Housing,992.45,Bank Transfer
+2026-04-13,Income,Salary,3974.83,UPI
+2026-01-21,Expense,Healthcare,191.85,Bank Transfer
+2026-02-18,Expense,Healthcare,52.32,UPI
+2025-10-30,Expense,Food,59.22,Debit Card
+2026-03-22,Expense,Housing,1047.14,Debit Card
+2026-02-16,Income,Investments,1607.56,Cash
+2025-12-02,Expense,Food,15.8,UPI
+2026-01-13,Expense,Healthcare,237.23,Cash
+2026-04-16,Expense,Utilities,69.24,Debit Card
+2026-04-06,Expense,Entertainment,237.97,Debit Card
+2026-03-21,Income,Freelance,551.24,UPI
+2025-11-01,Expense,Food,80.1,Credit Card
+2026-03-28,Expense,Entertainment,242.32,Bank Transfer
+2026-03-19,Expense,Utilities,258.02,Cash
+2026-04-16,Expense,Food,77.02,Cash
+2026-01-16,Expense,Food,76.61,UPI
+2025-11-25,Income,Business,2844.86,Bank Transfer
+2026-02-02,Expense,Entertainment,194.61,Debit Card
+2026-03-11,Expense,Transportation,153.82,Credit Card
+2025-11-18,Income,Business,1602.45,Bank Transfer
+2025-12-14,Expense,Food,35.21,Credit Card
+2026-02-10,Expense,Housing,963.53,Bank Transfer
+2025-11-26,Expense,Food,94.89,Bank Transfer
+2026-01-07,Income,Freelance,313.38,Debit Card
+2026-03-01,Expense,Transportation,43.95,UPI
+2025-12-11,Income,Business,1701.3,Cash
+2025-11-09,Income,Investments,1011.4,Debit Card
+2026-03-17,Expense,Transportation,88.49,Bank Transfer
+2025-10-24,Income,Investments,324.88,Credit Card
+2025-10-20,Expense,Entertainment,146.47,Credit Card
+2025-11-04,Expense,Food,95.68,Credit Card
+2026-04-10,Expense,Transportation,139.53,Debit Card
+2026-03-04,Expense,Food,23.8,UPI
+2025-11-25,Expense,Housing,1419.17,Cash
+2025-11-21,Expense,Transportation,113.99,Cash
+2026-04-11,Income,Investments,1069.92,Bank Transfer
+2026-04-13,Income,Freelance,302.05,UPI
+2025-10-25,Income,Salary,4999.35,Cash
+2025-11-28,Income,Freelance,1487.54,Bank Transfer
+2026-01-04,Expense,Transportation,100.9,Bank Transfer
+2026-01-27,Income,Investments,1763.83,Debit Card
+2025-11-24,Expense,Entertainment,170.15,UPI
+2025-11-25,Expense,Transportation,160.59,Cash
+2026-03-15,Income,Salary,4842.71,Debit Card
+2025-11-17,Expense,Housing,839.23,Credit Card
+2025-12-31,Income,Business,1915.73,Cash
+2025-10-25,Expense,Housing,1206.65,Credit Card
+2025-11-07,Expense,Entertainment,21.83,UPI
+2026-01-12,Expense,Utilities,219.87,Bank Transfer
+2026-01-25,Expense,Housing,592.82,Debit Card
+2026-03-29,Expense,Food,19.16,Debit Card
+2026-03-25,Income,Investments,1382.38,Credit Card
+2025-11-28,Income,Freelance,1177.89,Debit Card
+2025-11-02,Expense,Entertainment,110.9,Cash
+2026-02-19,Expense,Food,69.89,Bank Transfer
+2026-01-01,Expense,Transportation,18.17,Debit Card
+2025-12-16,Expense,Food,32.4,UPI
+2025-12-19,Expense,Utilities,265.41,Debit Card
+2025-11-09,Expense,Housing,1444.3,Bank Transfer
+2025-10-20,Expense,Transportation,113.85,Cash
+2026-01-03,Income,Business,1156.46,Credit Card
+2026-02-09,Income,Investments,498.37,Credit Card
+2025-12-17,Expense,Housing,1246.53,Credit Card
+2025-11-23,Expense,Transportation,69.75,Bank Transfer
+2026-03-10,Expense,Housing,1156.28,Debit Card
+2025-12-31,Expense,Transportation,146.38,Credit Card
+2025-10-30,Expense,Food,60.66,Bank Transfer
+2026-02-10,Income,Freelance,1157.24,Cash
+2026-02-01,Expense,Entertainment,142.28,Bank Transfer
+2026-02-23,Expense,Healthcare,287.2,UPI
+2026-01-08,Expense,Housing,1462.94,UPI
+2026-03-10,Expense,Housing,1184.06,Cash
+2025-12-13,Income,Business,2414.26,UPI
+2026-04-04,Expense,Transportation,54.59,Cash
+2025-11-08,Expense,Entertainment,153.21,UPI
+2026-03-03,Expense,Utilities,165.44,Cash
+2025-11-21,Expense,Entertainment,220.65,Cash
+2026-01-20,Income,Salary,3730.25,UPI
+2026-02-14,Expense,Food,29.06,UPI
+2026-02-11,Expense,Healthcare,107.22,Credit Card
+2026-03-01,Expense,Transportation,94.45,Bank Transfer
+2026-02-04,Expense,Utilities,149.55,UPI
+2025-12-18,Expense,Transportation,33.85,Credit Card
+2025-11-17,Expense,Transportation,48.01,Credit Card
+2025-10-27,Income,Investments,1818.31,Bank Transfer
+2026-01-20,Expense,Food,79.94,Debit Card
+2026-04-05,Income,Freelance,943.6,Debit Card
+2025-12-06,Income,Salary,4892.97,Bank Transfer
+2026-01-09,Expense,Transportation,45.21,UPI
+2026-02-22,Expense,Housing,608.25,Credit Card
+2025-11-25,Expense,Housing,786.23,Debit Card
+2026-02-26,Expense,Utilities,270.81,Credit Card
+2025-11-28,Expense,Housing,843.81,UPI
+2025-12-14,Expense,Housing,1435.9,Bank Transfer
+2026-01-07,Expense,Transportation,139.2,Cash
+2026-03-08,Expense,Transportation,148.44,UPI
+2026-03-21,Expense,Transportation,45.14,Cash
+2026-02-12,Expense,Utilities,265.38,Credit Card
+2025-12-22,Expense,Transportation,43.03,Bank Transfer
+2025-12-21,Income,Investments,1154.36,Debit Card
+2026-01-25,Expense,Housing,710.4,UPI
+2025-11-26,Income,Freelance,255.8,Credit Card
+2026-03-02,Expense,Transportation,139.26,Credit Card
+2025-11-06,Expense,Housing,776.14,Debit Card
+2025-11-20,Expense,Entertainment,172.01,Bank Transfer
+2025-11-17,Expense,Food,48.45,Bank Transfer
+2026-04-08,Expense,Transportation,158.6,UPI
+2026-03-25,Expense,Healthcare,49.84,Debit Card
+2025-12-24,Expense,Entertainment,230.71,Cash
+2026-01-25,Expense,Healthcare,205.48,Cash
+2026-02-25,Expense,Housing,1080.77,Cash
+2026-01-03,Expense,Food,24.02,Debit Card
+2026-04-04,Income,Salary,3563.87,Bank Transfer
+2026-01-06,Expense,Healthcare,31.99,UPI
+2026-01-12,Income,Salary,4306.81,Cash
+2025-11-10,Expense,Transportation,176.79,Cash
+2026-01-06,Expense,Food,17.34,Debit Card
+2026-01-17,Income,Business,1922.28,Credit Card
+2025-12-08,Income,Freelance,441.72,Credit Card
+2026-02-26,Income,Business,2236.8,UPI
+2026-01-30,Income,Freelance,864.44,Debit Card
+2025-11-07,Expense,Food,93.62,Credit Card
+2025-12-14,Expense,Food,46.0,Debit Card
+2025-12-05,Expense,Food,22.13,Credit Card
+2026-03-28,Expense,Food,88.97,Cash
+2025-12-13,Expense,Housing,854.06,Bank Transfer
+2026-03-02,Expense,Transportation,61.28,Cash
+2026-02-20,Expense,Utilities,270.63,Debit Card
+2025-11-09,Income,Freelance,716.51,Credit Card
+2026-01-18,Expense,Entertainment,20.04,Bank Transfer
+2026-02-24,Expense,Housing,975.13,UPI
+2025-11-25,Income,Freelance,1226.24,Bank Transfer
+2025-11-03,Expense,Housing,1349.49,Cash
+2026-04-13,Income,Freelance,610.22,Bank Transfer
+2026-03-15,Expense,Food,76.69,Credit Card
+2025-12-03,Income,Business,1073.93,UPI
+2026-02-09,Income,Business,2955.94,Bank Transfer
+2026-01-13,Expense,Utilities,75.61,Cash
+2026-03-17,Income,Salary,2565.77,UPI
+2025-10-25,Expense,Housing,1340.87,Bank Transfer
+2026-04-08,Income,Investments,864.82,Credit Card
+2026-03-31,Expense,Utilities,215.45,Bank Transfer
+2025-12-18,Expense,Food,99.63,Bank Transfer
+2026-03-09,Expense,Utilities,183.9,Debit Card
+2026-01-03,Income,Business,2675.12,Bank Transfer
+2025-10-26,Income,Freelance,1385.03,Cash
+2025-12-25,Expense,Housing,1055.86,Bank Transfer
+2025-10-23,Income,Business,2443.66,Bank Transfer
+2026-01-14,Income,Salary,4415.69,Bank Transfer
+2025-12-08,Expense,Healthcare,128.07,Bank Transfer
+2026-01-05,Expense,Food,78.54,Debit Card
+2026-03-10,Expense,Transportation,89.05,Cash
+2025-11-13,Expense,Utilities,74.67,Debit Card
+2026-02-21,Expense,Housing,836.24,Cash
+2026-01-29,Expense,Housing,988.36,Debit Card
+2026-03-11,Income,Freelance,826.38,Debit Card
+2025-12-29,Income,Freelance,362.63,Cash
+2026-01-16,Income,Investments,1837.87,UPI
+2025-11-06,Expense,Housing,1331.54,Cash
+2026-01-07,Expense,Transportation,65.81,UPI
+2026-04-15,Expense,Housing,518.12,Credit Card
+2025-12-08,Expense,Healthcare,123.83,Bank Transfer
+2026-03-19,Expense,Entertainment,130.13,Bank Transfer
+2025-11-09,Expense,Entertainment,127.03,UPI
+2025-11-19,Income,Salary,2216.69,Cash
+2026-03-03,Expense,Food,14.59,UPI
+2026-03-01,Expense,Transportation,154.5,Cash
+2025-11-02,Income,Freelance,1302.69,Bank Transfer
+2026-02-21,Expense,Healthcare,142.68,Cash
+2025-11-26,Expense,Housing,1407.69,UPI
+2026-03-12,Income,Freelance,351.4,Cash
+2026-01-11,Expense,Housing,614.92,Credit Card
+2025-12-31,Expense,Transportation,133.56,Credit Card
+2026-01-26,Expense,Housing,1097.65,Bank Transfer
+2026-04-03,Expense,Food,94.5,UPI
