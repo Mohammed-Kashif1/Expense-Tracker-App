@@ -1,0 +1,32 @@
+# ---------------------------------------------------
+# .gitignore for Expense Tracker App
+# ---------------------------------------------------
+
+# 1. Virtual Environments (NEVER upload this, it has thousands of files)
+venv/
+env/
+.env
+
+# 2. Local Data (Data is generated locally, no need to push CSVs to GitHub)
+data/
+*.csv
+
+# 3. Python Cache (Junk files created by Python automatically)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# 4. OS Specific Files (Junk files created by Mac/Windows)
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# 5. IDE Specific Files (Settings from VS Code, PyCharm, etc.)
+.vscode/
+.idea/
+*.swp
+
+# 6. Streamlit specific
+.streamlit/
